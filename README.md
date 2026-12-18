@@ -14,7 +14,7 @@ Responsive dark-themed portfolio for aspiring Data Analyst / Data Scientist, wit
 Extract the ZIP, keep the `assets` folder beside `index.html`, and open `index.html` in a browser. Tableau requires internet access; PDF preview depends on browser support.
 
 ## Profile photo
-The original JPG was not included with the uploaded files. The site first looks for `assets/vishal-joshi.jpg`, then tries the existing public GitHub image, then displays a local initials graphic. For offline use, place your original JPG at that path. When updating the existing GitHub repository, keep its original JPG.
+The homepage loads `assets/vishal-joshi.webp` from the included assets folder. If the file is missing, the page tries the same portrait on GitHub and then displays the local initials graphic.
 
 ## Publish with GitHub Pages
-Upload the contents of this ZIP to the root of your portfolio repository, replacing `index.html`, `styles.css`, `script.js`, `README.md` and the resume assets, and adding `assets/profile-fallback.svg`. Do not delete the existing profile photo. In Settings → Pages, select Deploy from a branch → main → / (root).
+Upload the contents of this ZIP to the root of your portfolio repository, including the `assets` folder. In Settings → Pages, select Deploy from a branch → main → / (root).
