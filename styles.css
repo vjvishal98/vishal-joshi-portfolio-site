@@ -110,3 +110,40 @@
 @media(max-width:1050px){.topbar{height:76px;padding:0 5%;justify-content:space-between}.menu-toggle{display:block;margin-left:auto}.nav{display:none;position:absolute;top:75px;left:0;right:0;background:#0b0c0f;padding:18px 6%;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}.nav.open{display:flex}.nav a{font-size:13px}}
 @media(max-width:700px){.dashboard-card .project-info{padding:22px}.skill-groups{grid-template-columns:1fr}.dashboard-section .section-title-row .btn{margin-top:18px}.dashboard-viewer{height:900px}.dashboard-intro{margin-top:0}.analytics-stats{gap:10px}}
 @media(max-width:620px){.topbar{height:65px}.nav{top:64px}}
+
+.automobile-art { background: #fff; cursor: pointer; }
+.automobile-art img { object-fit: contain; object-position: center top; }
+.automobile-dashboard .dashboard-viewer {
+  min-width: 0;
+  height: clamp(650px, 85vh, 980px);
+}
+@media (min-width: 1248px) {
+  .automobile-dashboard { padding-inline: clamp(20px, (100% - 1210px) / 2, 9%); }
+  .automobile-dashboard .dashboard-viewer { min-height: 720px; }
+}
+.automobile-dashboard .section-title-row .btn,
+.automobile-dashboard .resume-viewer-bar a { flex-shrink: 0; }
+.automobile-dashboard .resume-viewer-bar i { flex-shrink: 0; }
+@media (min-width: 1051px) and (max-width: 1200px) {
+  .topbar { padding-inline: 4%; gap: 16px; }
+  .nav { gap: 14px; }
+}
+@media (max-width: 1050px) {
+  .nav.open { max-height: calc(100dvh - 76px); overflow-y: auto; }
+}
+@media (max-width: 700px) {
+  .automobile-dashboard .section-title-row { display: block; }
+  .automobile-dashboard .dashboard-viewer { height: 74vh; }
+  .automobile-featured .analytics-stats strong { font-size: clamp(17px, 5.3vw, 25px); }
+  .automobile-featured .analytics-stats small { line-height: 1.4; }
+}
+.resume-snapshot img { display: block; width: 100%; height: auto; }
+.resume-snapshot { display: block; max-width: 900px; margin: 0 auto; }
+@media (max-width: 460px) {
+  .automobile-featured .project-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 8px; }
+  .automobile-featured .project-actions .btn { justify-content: center; padding-inline: 6px; text-align: center; }
+  .automobile-featured .project-actions .text-link { grid-column: 1 / -1; }
+}
+@media (max-width: 365px) {
+  .automobile-featured .project-actions { grid-template-columns: 1fr; }
+}

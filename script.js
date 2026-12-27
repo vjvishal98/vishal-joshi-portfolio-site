@@ -19,3 +19,9 @@ if (portrait) {
   portrait.addEventListener('error', recoverPortrait);
   if (portrait.complete && portrait.naturalWidth === 0) recoverPortrait();
 }
+
+if (navigator.pdfViewerEnabled && window.matchMedia('(min-width: 701px)').matches) {
+  const pdf = document.getElementById('resume-embed');
+  document.querySelector('.resume-snapshot').replaceWith(pdf.content);
+  pdf.remove();
+}
