@@ -7,7 +7,7 @@ Extract the full ZIP, then open **index.html**. Keep the assets and automobile f
 - The Python, Power BI and Tableau icons beside the portrait filter the seven projects. Select **All** to restore the full list.
 - Use **Preview** on a dashboard to inspect and zoom its saved image. Switch reports from the dropdown. **Interactive** loads the published dashboard. Use **Open live dashboard** if your browser blocks embedded content. Press Escape to close.
 - The automobile project continues to open [Vishal’s published report](https://vjvishal98.github.io/Automobile-Production-Analytics/). The original standalone report files are preserved in the automobile folder.
-- Open a skill category to see its tools. Use the buttons under **My background** for experience, education, certificates and the 2027 resume. The header’s **Resume** button downloads the PDF.
+- All four categories in **Skills & tools** are always visible. Use the buttons under **My background** for experience, education, certificates and the 2027 resume. The header’s **Resume** button downloads the PDF.
 - Pause or restart animation using the circular button beside the portrait. The page respects reduced-motion preferences by default. The email copy control selects the address as a fallback when clipboard access is unavailable.
 
 ## Files and hosting
